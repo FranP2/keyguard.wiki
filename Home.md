@@ -9,3 +9,4 @@ Projeto final da disciplina .
 |Nivia Léticia|Designer|caang.2023119minf0026@aluno.ifpi.edu.br||
 |Cruz Sthefanny|Front-end|caang.2023119minf0023@aluno.ifpi.edu.br|CruzSthefanny|
 |Kauê Rayan|Front-end|caang.2023119minf0002@aluno.ifpi.edu.br|Kaue012|
+|Tamires|teste|
